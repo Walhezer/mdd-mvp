@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: mdd-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: mdd_user
+      POSTGRES_PASSWORD: mdd_password
+      POSTGRES_DB: mdd_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - mdd_pgdata:/var/lib/postgresql/data
+
+volumes:
+  mdd_pgdata:
