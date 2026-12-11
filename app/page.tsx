@@ -1,36 +1,37 @@
+import Image from "next/image";
 import Link from "next/link";
 
-export const Home = () => {
+/**
+ * Public landing page displaying the MDD logo and authentication entry points.
+ */
+export default function HomePage() {
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-background">
-      <div className="text-center space-y-8">
-        <div className="flex justify-center">
-          <div className="bg-primary text-primary-foreground text-4xl font-bold px-8 py-4 rounded-2xl">
-            MDD
-          </div>
-        </div>
+    <main className="flex min-h-screen flex-col items-center justify-center bg-white px-6">
+      <div className="flex w-full max-w-md flex-col items-center gap-10">
+        <Image
+          src="/logo.png"
+          alt="MDD - Monde de Dév"
+          width={412}
+          height={238}
+          priority
+          className="h-auto w-64 sm:w-80 md:w-96"
+        />
 
-        <h1 className="text-3xl font-bold text-foreground">
-          Monde de Dév
-        </h1>
-
-        <div className="flex gap-4">
+        <div className="flex w-full flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8">
           <Link
             href="/login"
-            className="inline-flex items-center justify-center px-6 py-3 bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-colors"
+            className="inline-flex h-10 w-44 items-center justify-center rounded-lg border border-black bg-white px-6 text-base font-medium text-black transition-colors hover:bg-neutral-100"
           >
             Se connecter
           </Link>
           <Link
             href="/register"
-            className="inline-flex items-center justify-center px-6 py-3 border-2 border-primary text-primary rounded-lg hover:bg-primary hover:text-primary-foreground transition-colors"
+            className="inline-flex h-10 w-44 items-center justify-center rounded-lg border border-black bg-white px-6 text-base font-medium text-black transition-colors hover:bg-neutral-100"
           >
             S&apos;inscrire
           </Link>
         </div>
       </div>
-    </div>
+    </main>
   );
-};
-
-export default Home;
+}
