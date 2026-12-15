@@ -6,7 +6,7 @@ import Link from "next/link";
  */
 export default function HomePage() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-white px-6">
+    <main className="flex min-h-screen flex-col items-center justify-start bg-white px-6 pt-20 md:justify-center md:pt-0">
       <div className="flex w-full max-w-md flex-col items-center gap-10">
         <Image
           src="/logo.png"
@@ -14,7 +14,7 @@ export default function HomePage() {
           width={412}
           height={238}
           priority
-          className="h-auto w-64 sm:w-80 md:w-96"
+          className="h-auto w-56 sm:w-80 md:w-103"
         />
 
         <div className="flex w-full flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8">
