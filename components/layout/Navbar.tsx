@@ -54,7 +54,7 @@ export function Navbar() {
 
     return (
         <header className="relative w-full border-b border-black bg-white">
-            <div className="flex h-16 items-center justify-between px-4 md:h-[94px] md:px-6">
+            <div className="flex h-16 items-center justify-between px-4 md:h-23.5 md:px-6">
                 {/* Logo */}
                 <Link href="/articles" className="shrink-0" aria-label="MDD - Accueil">
                     <Image
@@ -63,7 +63,7 @@ export function Navbar() {
                         width={140}
                         height={81}
                         priority
-                        className="h-12 w-auto md:h-[81px] md:w-[140px]"
+                        className="h-12 w-auto md:h-20.25 md:w-35"
                     />
                 </Link>
 
