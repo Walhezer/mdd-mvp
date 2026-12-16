@@ -1,0 +1,1 @@
+export default function ThemesPage() { return <h1>Thèmes</h1>; }
